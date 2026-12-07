@@ -1,2 +1,2 @@
 # Week-15-Assignment
-Week 15 Assignment - Jupyter Notebook
+This project used pandas to perform exploratory data analytics
